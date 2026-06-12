@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte, Futuro Sustentável</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f9f4;
+    color:#333;
+    transition:0.4s;
+}
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+header h1{
+    font-size:4rem;
+    animation:fadeDown 1.5s ease;
+}
+
+header p{
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+@keyframes fadeDown{
+    from{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+section{
+    padding:80px 10%;
+}
+
+.titulo{
+    text-align:center;
+    color:#2e7d32;
+    margin-bottom:40px;
+    font-size:2rem;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+}
+
+.credito{
+    font-size:0.8rem;
+    margin-top:5px;
+}
+
+.estatisticas{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.numero{
+    font-size:3rem;
+    color:#2e7d32;
+    font-weight:bold;
+}
+
+.box{
+    text-align:center;
+}
+
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Botão de acessibilidade */
+
+.acessibilidade{
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:#ff9800;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:20px;
+    z-index:999;
+}
+
+.alto-contraste{
+    background:black;
+    color:white;
+}
+
+.alto-contraste .card{
+    background:#222;
+    color:white;
+}
+
+.alto-contraste footer{
+    background:black;
+}
+
+.reveal{
+    opacity:0;
+    transform:translateY(50px);
+    transition:1s;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+</style>
+</head>
+<body>
+
+<button class="acessibilidade" onclick="alternarAcessibilidade()">
+♿
+</button>
+
+<header>
+    <div>
+        <h1>Agro Forte, Futuro Sustentável</h1>
+        <p>Equilíbrio entre produção agrícola e preservação ambiental</p>
+    </div>
+</header>
+
+<section class="reveal">
+    <h2 class="titulo">O Agro e a Sustentabilidade</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🌱 Produção Responsável</h3>
+            <p>
+                O uso de tecnologias sustentáveis aumenta a produtividade
+                sem comprometer os recursos naturais.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💧 Uso Consciente da Água</h3>
+            <p>
+                Sistemas de irrigação inteligentes reduzem desperdícios
+                e preservam os mananciais.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌳 Preservação Ambiental</h3>
+            <p>
+                A proteção das áreas verdes garante biodiversidade
+                e equilíbrio ecológico.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="reveal">
+    <h2 class="titulo">Dados do Agro Sustentável</h2>
+
+    <div class="estatisticas">
+
+        <div class="box">
+            <div class="numero" data-target="80">0</div>
+            <p>% de eficiência hídrica</p>
+        </div>
+
+        <div class="box">
+            <div class="numero" data-target="60">0</div>
+            <p>% redução de desperdícios</p>
+        </div>
+
+        <div class="box">
+            <div class="numero" data-target="100">0</div>
+            <p>% compromisso com o futuro</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="reveal">
+    <h2 class="titulo">Galeria</h2>
+
+    <div class="galeria">
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854">
+            <p class="credito">
+                Fonte: Unsplash - Agricultura Sustentável
+            </p>
+        </div>
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399">
+            <p class="credito">
+                Fonte: Unsplash - Plantação Agrícola
+            </p>
+        </div>
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+            <p class="credito">
+                Fonte: Unsplash - Natureza e Sustentabilidade
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>Agro Forte, Futuro Sustentável © 2025</p>
+</footer>
+
+<script>
+
+// acessibilidade
+
+function alternarAcessibilidade(){
+    document.body.classList.toggle("alto-contraste");
+
+    if(document.body.style.fontSize === "20px"){
+        document.body.style.fontSize = "16px";
+    } else {
+        document.body.style.fontSize = "20px";
+    }
+}
+
+// animação ao rolar
+
+window.addEventListener('scroll', revelar);
+
+function revelar(){
+    const elementos = document.querySelectorAll('.reveal');
+
+    elementos.forEach(el => {
+        const posicao = el.getBoundingClientRect().top;
+        const alturaTela = window.innerHeight - 100;
+
+        if(posicao < alturaTela){
+            el.classList.add('active');
+        }
+    });
+}
+
+revelar();
+
+// contador animado
+
+const numeros = document.querySelectorAll('.numero');
+
+numeros.forEach(numero => {
+
+    const atualizar = () => {
+
+        const alvo = +numero.getAttribute('data-target');
+        const atual = +numero.innerText;
+
+        const incremento = alvo / 100;
+
+        if(atual < alvo){
+            numero.innerText = Math.ceil(atual + incremento);
+            setTimeout(atualizar,20);
+        }else{
+            numero.innerText = alvo;
+        }
+    }
+
+    atualizar();
+
+});
+
+</script>
+
+</body>
+</html>
